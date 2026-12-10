@@ -2,13 +2,14 @@
 
 #include <errno.h>
 #include <limits.h>
+#include <signal.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
 #include <time.h>
 #include <unistd.h>
 
-volatile sig_atomic_t stop_requested = 0;
+sig_atomic_t stop_requested = 0;
 
 void handle_signal(int signal_number) {
     (void)signal_number;

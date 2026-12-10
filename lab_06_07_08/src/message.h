@@ -1,6 +1,5 @@
 #pragma once
 
-#include <signal.h>
 #include <stddef.h>
 #include <stdint.h>
 #include <zmq.h>
