@@ -39,8 +39,8 @@ int main(int argc, char* argv[]) {
     int input_open = 1;
     int timeout = 0;
 
-    while (input_open && !stop_requested && !controller.fatal_error) {
-        if (poll_events(&controller, 1, timeout) && !stop_requested) {
+    while (input_open && !is_stop_requested() && !controller.fatal_error) {
+        if (poll_events(&controller, 1, timeout) && !is_stop_requested()) {
             input_open = read_commands(&controller, &input);
         }
 

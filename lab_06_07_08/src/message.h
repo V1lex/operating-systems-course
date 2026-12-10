@@ -43,8 +43,7 @@ typedef struct {
     const char* key;
 } Packet;
 
-extern sig_atomic_t stop_requested;
-
+int is_stop_requested(void);
 int install_signal_handlers(void);
 int parse_int(const char* text, int* value);
 int64_t monotonic_ms(void);

@@ -1,0 +1,274 @@
+execve("/usr/bin/ls", ["ls", "-l", "lab_02/data"], 0xffffdb4907f0 /* 65 vars */) = 0
+brk(NULL)                               = 0xc2c23d35a000
+mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xf8989e291000
+faccessat(AT_FDCWD, "/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=63707, ...}) = 0
+mmap(NULL, 63707, PROT_READ, MAP_PRIVATE, 3, 0) = 0xf8989e24b000
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libselinux.so.1", O_RDONLY|O_CLOEXEC) = 3
+read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+fstat(3, {st_mode=S_IFREG|0644, st_size=264608, ...}) = 0
+mmap(NULL, 337200, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xf8989e1f8000
+mmap(0xf8989e200000, 271664, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xf8989e200000
+munmap(0xf8989e1f8000, 32768)           = 0
+munmap(0xf8989e243000, 30000)           = 0
+mprotect(0xf8989e230000, 61440, PROT_NONE) = 0
+mmap(0xf8989e23f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x3f000) = 0xf8989e23f000
+mmap(0xf8989e241000, 5424, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xf8989e241000
+mmap(0xf8989e200000, 196608, PROT_READ|PROT_EXEC|0x10, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xf8989e200000
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = 3
+read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+fstat(3, {st_mode=S_IFREG|0644, st_size=133776, ...}) = 0
+mmap(NULL, 263072, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xf8989e1bf000
+mmap(0xf8989e1c0000, 197536, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xf8989e1c0000
+munmap(0xf8989e1bf000, 4096)            = 0
+munmap(0xf8989e1f1000, 58272)           = 0
+mprotect(0xf8989e1df000, 65536, PROT_NONE) = 0
+mmap(0xf8989e1ef000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1f000) = 0xf8989e1ef000
+mmap(0xf8989e1c0000, 126976, PROT_READ|PROT_EXEC|0x10, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xf8989e1c0000
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libm.so.6", O_RDONLY|O_CLOEXEC) = 3
+read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+fstat(3, {st_mode=S_IFREG|0644, st_size=723144, ...}) = 0
+mmap(NULL, 851992, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xf8989e0ef000
+mmap(0xf8989e0f0000, 786456, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xf8989e0f0000
+munmap(0xf8989e0ef000, 4096)            = 0
+munmap(0xf8989e1b1000, 57368)           = 0
+mprotect(0xf8989e19f000, 65536, PROT_NONE) = 0
+mmap(0xf8989e1af000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xaf000) = 0xf8989e1af000
+mmap(0xf8989e0f0000, 716800, PROT_READ|PROT_EXEC|0x10, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xf8989e0f0000
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\3101\2\0\0\0\0\0"..., 832) = 832
+fstat(3, {st_mode=S_IFREG|0755, st_size=1788240, ...}) = 0
+mmap(NULL, 1957440, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xf8989df12000
+mmap(0xf8989df20000, 1891904, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xf8989df20000
+munmap(0xf8989df12000, 57344)           = 0
+munmap(0xf8989e0ee000, 7744)            = 0
+mprotect(0xf8989e0c9000, 81920, PROT_NONE) = 0
+mmap(0xf8989e0dd000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1ad000) = 0xf8989e0dd000
+mmap(0xf8989e0e2000, 48704, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xf8989e0e2000
+mmap(0xf8989df20000, 1740800, PROT_READ|PROT_EXEC|0x10, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xf8989df20000
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libpcre2-8.so.0", O_RDONLY|O_CLOEXEC) = 3
+read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+fstat(3, {st_mode=S_IFREG|0644, st_size=658040, ...}) = 0
+mmap(NULL, 786968, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xf8989de5f000
+mmap(0xf8989de60000, 721432, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xf8989de60000
+munmap(0xf8989de5f000, 4096)            = 0
+munmap(0xf8989df11000, 57880)           = 0
+mprotect(0xf8989def7000, 98304, PROT_NONE) = 0
+mmap(0xf8989df0f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x9f000) = 0xf8989df0f000
+mmap(0xf8989de60000, 618496, PROT_READ|PROT_EXEC|0x10, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xf8989de60000
+close(3)                                = 0
+mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xf8989e28f000
+mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xf8989e28c000
+set_tid_address(0xf8989e28c448)         = 4266
+set_robust_list(0xf8989e28c100, 24)     = 0
+rseq(0xf8989e28cbc0, 0x21, 0, 0xd428bc00) = 0
+mprotect(0xf8989e0dd000, 12288, PROT_READ) = 0
+mprotect(0xf8989df0f000, 4096, PROT_READ) = 0
+mprotect(0xf8989e1af000, 4096, PROT_READ) = 0
+mprotect(0xf8989e1ef000, 4096, PROT_READ) = 0
+mprotect(0xf8989e23f000, 4096, PROT_READ) = 0
+mprotect(0xc2c222ebf000, 1380352, PROT_READ) = 0
+mprotect(0xf8989e299000, 8192, PROT_READ) = 0
+prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+getrandom("\xc0\x5d\x81\x56\xd3\xf9\xca\xe6", 8, GRND_NONBLOCK) = 8
+munmap(0xf8989e24b000, 63707)           = 0
+statfs("/sys/fs/selinux", 0xffffd75aaf90) = -1 ENOENT (No such file or directory)
+statfs("/selinux", 0xffffd75aaf90)      = -1 ENOENT (No such file or directory)
+brk(NULL)                               = 0xc2c23d35a000
+brk(0xc2c23d400000)                     = 0xc2c23d400000
+openat(AT_FDCWD, "/proc/filesystems", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0444, st_size=0, ...}) = 0
+read(3, "nodev\tsysfs\nnodev\ttmpfs\nnodev\tpr"..., 1024) = 384
+read(3, "", 1024)                       = 0
+close(3)                                = 0
+faccessat(AT_FDCWD, "/etc/selinux/config", F_OK) = -1 ENOENT (No such file or directory)
+fcntl(0, F_GETFD)                       = 0
+fcntl(1, F_GETFD)                       = 0
+fcntl(2, F_GETFD)                       = 0
+rt_sigaction(SIGPIPE, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+ppoll([{fd=0, events=0}, {fd=1, events=0}, {fd=2, events=0}], 3, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+rt_sigaction(SIGPIPE, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+openat(AT_FDCWD, "/proc/self/maps", O_RDONLY|O_CLOEXEC) = 3
+prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+fstat(3, {st_mode=S_IFREG|0444, st_size=0, ...}) = 0
+read(3, "c2c2225f0000-c2c222eac000 r-xp 0"..., 1024) = 1024
+read(3, "gnu/libc.so.6\nf8989e0c9000-f8989"..., 1024) = 1024
+read(3, "/lib/aarch64-linux-gnu/libgcc_s."..., 1024) = 1024
+read(3, "var]\nf8989e297000-f8989e299000 r"..., 1024) = 459
+close(3)                                = 0
+sched_getaffinity(4266, 32, [0 1])      = 8
+rt_sigaction(SIGSEGV, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+sigaltstack(NULL, {ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=0}) = 0
+mmap(NULL, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0xf8989e287000
+mprotect(0xf8989e287000, 4096, PROT_NONE) = 0
+sigaltstack({ss_sp=0xf8989e288000, ss_flags=0, ss_size=16384}, NULL) = 0
+gettid()                                = 4266
+rt_sigaction(SIGSEGV, {sa_handler=0xc2c222870db0, sa_mask=[], sa_flags=SA_ONSTACK|SA_SIGINFO}, NULL, 8) = 0
+rt_sigaction(SIGBUS, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+rt_sigaction(SIGBUS, {sa_handler=0xc2c222870db0, sa_mask=[], sa_flags=SA_ONSTACK|SA_SIGINFO}, NULL, 8) = 0
+prctl(PR_GET_AUXV, 0xffffd75aaa08, 0x200, 0, 0) = 432
+statx(AT_FDCWD, "/usr/share/coreutils/locales/ls", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+statx(AT_FDCWD, "/usr/share/coreutils/locales/uucore", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+openat(AT_FDCWD, "/usr/share/coreutils/locales/uucore/en-US.ftl", O_RDONLY|O_CLOEXEC) = 3
+statx(3, "", AT_STATX_SYNC_AS_STAT|AT_EMPTY_PATH, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=4080, ...}) = 0
+read(3, "# Common strings shared across a"..., 4080) = 4080
+read(3, "", 32)                         = 0
+close(3)                                = 0
+statx(AT_FDCWD, "/usr/share/coreutils/locales/ls", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0
+openat(AT_FDCWD, "/usr/share/coreutils/locales/ls/en-US.ftl", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+rt_sigaction(SIGPIPE, {sa_handler=SIG_DFL, sa_mask=[PIPE], sa_flags=SA_RESTART}, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTART}, 8) = 0
+rt_sigaction(SIGSEGV, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=0}, {sa_handler=0xc2c222870db0, sa_mask=[], sa_flags=SA_ONSTACK|SA_SIGINFO}, 8) = 0
+rt_sigaction(SIGBUS, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=0}, {sa_handler=0xc2c222870db0, sa_mask=[], sa_flags=SA_ONSTACK|SA_SIGINFO}, 8) = 0
+ioctl(1, TCGETS2, {c_iflag=BRKINT|ICRNL|IXON|IXANY|IMAXBEL|IUTF8, c_oflag=NL0|CR0|TAB0|BS0|VT0|FF0|OPOST|ONLCR, c_cflag=B38400|CS8|CREAD|HUPCL, c_lflag=ISIG|ICANON|ECHO|ECHOE|ECHOK|IEXTEN|ECHOCTL|ECHOKE, ...}) = 0
+ioctl(1, TIOCGWINSZ, {ws_row=17, ws_col=126, ws_xpixel=1008, ws_ypixel=289}) = 0
+ioctl(1, TIOCGWINSZ, {ws_row=17, ws_col=126, ws_xpixel=1008, ws_ypixel=289}) = 0
+ioctl(1, TCGETS2, {c_iflag=BRKINT|ICRNL|IXON|IXANY|IMAXBEL|IUTF8, c_oflag=NL0|CR0|TAB0|BS0|VT0|FF0|OPOST|ONLCR, c_cflag=B38400|CS8|CREAD|HUPCL, c_lflag=ISIG|ICANON|ECHO|ECHOE|ECHOK|IEXTEN|ECHOCTL|ECHOKE, ...}) = 0
+ioctl(1, TCGETS2, {c_iflag=BRKINT|ICRNL|IXON|IXANY|IMAXBEL|IUTF8, c_oflag=NL0|CR0|TAB0|BS0|VT0|FF0|OPOST|ONLCR, c_cflag=B38400|CS8|CREAD|HUPCL, c_lflag=ISIG|ICANON|ECHO|ECHOE|ECHOK|IEXTEN|ECHOCTL|ECHOKE, ...}) = 0
+statx(AT_FDCWD, "lab_02/data", AT_STATX_SYNC_AS_STAT|AT_SYMLINK_NOFOLLOW, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0775, stx_size=4096, ...}) = 0
+openat(AT_FDCWD, "lab_02/data", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
+fstat(3, {st_mode=S_IFDIR|0775, st_size=4096, ...}) = 0
+newfstatat(AT_FDCWD, "lab_02/data", {st_mode=S_IFDIR|0775, st_size=4096, ...}, AT_SYMLINK_NOFOLLOW) = 0
+getdents64(3, 0xc2c23d38e0b0 /* 5 entries */, 32768) = 152
+getdents64(3, 0xc2c23d38e0b0 /* 0 entries */, 32768) = 0
+statx(3, "negatives.txt", AT_STATX_SYNC_AS_STAT|AT_SYMLINK_NOFOLLOW, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0664, stx_size=24, ...}) = 0
+statx(3, "ok.txt", AT_STATX_SYNC_AS_STAT|AT_SYMLINK_NOFOLLOW, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0664, stx_size=64, ...}) = 0
+statx(3, "zero.txt", AT_STATX_SYNC_AS_STAT|AT_SYMLINK_NOFOLLOW, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0664, stx_size=18, ...}) = 0
+socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 4
+connect(4, {sa_family=AF_UNIX, sun_path="/var/run/nscd/socket"}, 110) = -1 ENOENT (No such file or directory)
+close(4)                                = 0
+socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 4
+connect(4, {sa_family=AF_UNIX, sun_path="/var/run/nscd/socket"}, 110) = -1 ENOENT (No such file or directory)
+close(4)                                = 0
+newfstatat(AT_FDCWD, "/etc/nsswitch.conf", {st_mode=S_IFREG|0644, st_size=594, ...}, 0) = 0
+newfstatat(AT_FDCWD, "/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+openat(AT_FDCWD, "/etc/nsswitch.conf", O_RDONLY|O_CLOEXEC) = 4
+fstat(4, {st_mode=S_IFREG|0644, st_size=594, ...}) = 0
+read(4, "# /etc/nsswitch.conf\n#\n# Example"..., 4096) = 594
+read(4, "", 4096)                       = 0
+fstat(4, {st_mode=S_IFREG|0644, st_size=594, ...}) = 0
+close(4)                                = 0
+openat(AT_FDCWD, "/etc/passwd", O_RDONLY|O_CLOEXEC) = 4
+fstat(4, {st_mode=S_IFREG|0644, st_size=2772, ...}) = 0
+lseek(4, 0, SEEK_SET)                   = 0
+read(4, "root:x:0:0:root:/root:/bin/bash\n"..., 4096) = 2772
+lseek(4, 1511, SEEK_SET)                = 1511
+close(4)                                = 0
+socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 4
+connect(4, {sa_family=AF_UNIX, sun_path="/var/run/nscd/socket"}, 110) = -1 ENOENT (No such file or directory)
+close(4)                                = 0
+socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 4
+connect(4, {sa_family=AF_UNIX, sun_path="/var/run/nscd/socket"}, 110) = -1 ENOENT (No such file or directory)
+close(4)                                = 0
+newfstatat(AT_FDCWD, "/etc/nsswitch.conf", {st_mode=S_IFREG|0644, st_size=594, ...}, 0) = 0
+openat(AT_FDCWD, "/etc/group", O_RDONLY|O_CLOEXEC) = 4
+fstat(4, {st_mode=S_IFREG|0644, st_size=1136, ...}) = 0
+lseek(4, 0, SEEK_SET)                   = 0
+read(4, "root:x:0:\ndaemon:x:1:\nbin:x:2:\ns"..., 4096) = 1136
+lseek(4, 828, SEEK_SET)                 = 828
+close(4)                                = 0
+listxattr("negatives.txt", 0xffffd75a8750, 4096) = -1 ENOENT (No such file or directory)
+listxattr("ok.txt", 0xffffd75a8750, 4096) = -1 ENOENT (No such file or directory)
+listxattr("zero.txt", 0xffffd75a8750, 4096) = -1 ENOENT (No such file or directory)
+listxattr("lab_02/data/negatives.txt", "", 4096) = 0
+openat(AT_FDCWD, "/usr/share/zoneinfo", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 4
+fstat(4, {st_mode=S_IFDIR|0755, st_size=4096, ...}) = 0
+getdents64(4, 0xc2c23d39eab0 /* 25 entries */, 32768) = 760
+getdents64(4, 0xc2c23d39eab0 /* 0 entries */, 32768) = 0
+close(4)                                = 0
+openat(AT_FDCWD, "/usr/share/zoneinfo/Australia", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 4
+fstat(4, {st_mode=S_IFDIR|0755, st_size=4096, ...}) = 0
+getdents64(4, 0xc2c23d39eab0 /* 16 entries */, 32768) = 496
+getdents64(4, 0xc2c23d39eab0 /* 0 entries */, 32768) = 0
+close(4)                                = 0
+openat(AT_FDCWD, "/usr/share/zoneinfo/Antarctica", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 4
+fstat(4, {st_mode=S_IFDIR|0755, st_size=4096, ...}) = 0
+getdents64(4, 0xc2c23d39eab0 /* 13 entries */, 32768) = 408
+getdents64(4, 0xc2c23d39eab0 /* 0 entries */, 32768) = 0
+close(4)                                = 0
+openat(AT_FDCWD, "/usr/share/zoneinfo/Pacific", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 4
+fstat(4, {st_mode=S_IFDIR|0755, st_size=4096, ...}) = 0
+getdents64(4, 0xc2c23d39eab0 /* 43 entries */, 32768) = 1312
+getdents64(4, 0xc2c23d39eab0 /* 0 entries */, 32768) = 0
+close(4)                                = 0
+openat(AT_FDCWD, "/usr/share/zoneinfo/Europe", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 4
+fstat(4, {st_mode=S_IFDIR|0755, st_size=12288, ...}) = 0
+getdents64(4, 0xc2c23d39eab0 /* 63 entries */, 32768) = 1968
+getdents64(4, 0xc2c23d39eab0 /* 0 entries */, 32768) = 0
+close(4)                                = 0
+openat(AT_FDCWD, "/usr/share/zoneinfo/Africa", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 4
+fstat(4, {st_mode=S_IFDIR|0755, st_size=4096, ...}) = 0
+getdents64(4, 0xc2c23d39eab0 /* 55 entries */, 32768) = 1736
+getdents64(4, 0xc2c23d39eab0 /* 0 entries */, 32768) = 0
+close(4)                                = 0
+openat(AT_FDCWD, "/usr/share/zoneinfo/Arctic", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 4
+fstat(4, {st_mode=S_IFDIR|0755, st_size=4096, ...}) = 0
+getdents64(4, 0xc2c23d39eab0 /* 3 entries */, 32768) = 80
+getdents64(4, 0xc2c23d39eab0 /* 0 entries */, 32768) = 0
+close(4)                                = 0
+openat(AT_FDCWD, "/usr/share/zoneinfo/Indian", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 4
+fstat(4, {st_mode=S_IFDIR|0755, st_size=4096, ...}) = 0
+getdents64(4, 0xc2c23d39eab0 /* 13 entries */, 32768) = 392
+getdents64(4, 0xc2c23d39eab0 /* 0 entries */, 32768) = 0
+close(4)                                = 0
+openat(AT_FDCWD, "/usr/share/zoneinfo/Atlantic", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 4
+fstat(4, {st_mode=S_IFDIR|0755, st_size=4096, ...}) = 0
+getdents64(4, 0xc2c23d39eab0 /* 13 entries */, 32768) = 408
+getdents64(4, 0xc2c23d39eab0 /* 0 entries */, 32768) = 0
+close(4)                                = 0
+openat(AT_FDCWD, "/usr/share/zoneinfo/Asia", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 4
+fstat(4, {st_mode=S_IFDIR|0755, st_size=12288, ...}) = 0
+getdents64(4, 0xc2c23d39eab0 /* 89 entries */, 32768) = 2792
+getdents64(4, 0xc2c23d39eab0 /* 0 entries */, 32768) = 0
+close(4)                                = 0
+openat(AT_FDCWD, "/usr/share/zoneinfo/America", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 4
+fstat(4, {st_mode=S_IFDIR|0755, st_size=20480, ...}) = 0
+getdents64(4, 0xc2c23d39eab0 /* 138 entries */, 32768) = 4440
+getdents64(4, 0xc2c23d39eab0 /* 0 entries */, 32768) = 0
+close(4)                                = 0
+openat(AT_FDCWD, "/usr/share/zoneinfo/America/Indiana", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 4
+fstat(4, {st_mode=S_IFDIR|0755, st_size=4096, ...}) = 0
+getdents64(4, 0xc2c23d39eab0 /* 10 entries */, 32768) = 296
+getdents64(4, 0xc2c23d39eab0 /* 0 entries */, 32768) = 0
+close(4)                                = 0
+openat(AT_FDCWD, "/usr/share/zoneinfo/America/Argentina", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 4
+fstat(4, {st_mode=S_IFDIR|0755, st_size=4096, ...}) = 0
+getdents64(4, 0xc2c23d39eab0 /* 14 entries */, 32768) = 432
+getdents64(4, 0xc2c23d39eab0 /* 0 entries */, 32768) = 0
+close(4)                                = 0
+openat(AT_FDCWD, "/usr/share/zoneinfo/America/Kentucky", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 4
+fstat(4, {st_mode=S_IFDIR|0755, st_size=4096, ...}) = 0
+getdents64(4, 0xc2c23d39eab0 /* 4 entries */, 32768) = 112
+getdents64(4, 0xc2c23d39eab0 /* 0 entries */, 32768) = 0
+close(4)                                = 0
+openat(AT_FDCWD, "/usr/share/zoneinfo/America/North_Dakota", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 4
+fstat(4, {st_mode=S_IFDIR|0755, st_size=4096, ...}) = 0
+getdents64(4, 0xc2c23d39eab0 /* 5 entries */, 32768) = 144
+getdents64(4, 0xc2c23d39eab0 /* 0 entries */, 32768) = 0
+close(4)                                = 0
+openat(AT_FDCWD, "/usr/share/zoneinfo/Etc", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 4
+fstat(4, {st_mode=S_IFDIR|0755, st_size=4096, ...}) = 0
+getdents64(4, 0xc2c23d39eab0 /* 37 entries */, 32768) = 1128
+getdents64(4, 0xc2c23d39eab0 /* 0 entries */, 32768) = 0
+close(4)                                = 0
+readlinkat(AT_FDCWD, "/etc/localtime", "/usr/share/zoneinfo/Europe/Mosco"..., 256) = 33
+openat(AT_FDCWD, "/usr/share/zoneinfo/Europe/Moscow", O_RDONLY|O_CLOEXEC) = 4
+statx(4, "", AT_STATX_SYNC_AS_STAT|AT_EMPTY_PATH, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=1535, ...}) = 0
+lseek(4, 0, SEEK_CUR)                   = 0
+read(4, "TZif2\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\21\0\0\0\21\0\0\0\0"..., 1535) = 1535
+read(4, "", 32)                         = 0
+statx(4, "", AT_STATX_SYNC_AS_STAT|AT_EMPTY_PATH, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=1535, ...}) = 0
+close(4)                                = 0
+listxattr("lab_02/data/ok.txt", "", 4096) = 0
+listxattr("lab_02/data/zero.txt", "", 4096) = 0
+close(3)                                = 0
+write(1, "total 12\n-rw-rw-r-- 1 parallels "..., 186) = 186
+sigaltstack({ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=16384}, NULL) = 0
+munmap(0xf8989e287000, 20480)           = 0
+exit_group(0)                           = ?
++++ exited with 0 +++

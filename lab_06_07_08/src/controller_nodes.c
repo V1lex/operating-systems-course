@@ -145,7 +145,7 @@ void create_node(Controller* controller, int id) {
         return;
     }
 
-    if (stop_requested || controller->fatal_error) {
+    if (is_stop_requested() || controller->fatal_error) {
         return;
     }
 
@@ -214,7 +214,7 @@ void remove_node(Controller* controller, int id) {
 
     wait_for_pending_requests(controller);
 
-    if (stop_requested || controller->fatal_error) {
+    if (is_stop_requested() || controller->fatal_error) {
         return;
     }
 

@@ -180,7 +180,7 @@ void handle_worker_packet(Worker* worker, Packet* packet) {
 int run_worker(Worker* worker, void* inbox) {
     zmq_pollitem_t item = {.socket = inbox, .events = ZMQ_POLLIN};
 
-    while (!stop_requested) {
+    while (!is_stop_requested()) {
         int timeout = POLL_INTERVAL_MS;
         int64_t now = monotonic_ms();
 

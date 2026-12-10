@@ -112,7 +112,7 @@ int read_commands(Controller* controller, InputBuffer* input) {
         return 0;
     }
 
-    for (ssize_t i = 0; i < received && !stop_requested && !controller->fatal_error; ++i) {
+    for (ssize_t i = 0; i < received && !is_stop_requested() && !controller->fatal_error; ++i) {
         if (input->length + 1 >= input->capacity) {
             size_t capacity = input->capacity == 0 ? sizeof(buffer) : input->capacity * 2;
             char* line = realloc(input->line, capacity);

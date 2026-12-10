@@ -175,7 +175,7 @@ MessageType send_request_and_wait(Controller* controller, void* socket, Message 
     int64_t deadline = message.sent_at_ms + REQUEST_TIMEOUT_MS;
     int timeout = 0;
 
-    while (controller->sync_reply == 0 && !stop_requested && !controller->fatal_error) {
+    while (controller->sync_reply == 0 && !is_stop_requested() && !controller->fatal_error) {
         poll_events(controller, 0, timeout);
         collect_finished_workers(controller);
         timeout = check_deadlines(controller);
@@ -208,7 +208,7 @@ int is_available(Controller* controller, size_t position) {
 void wait_for_pending_requests(Controller* controller) {
     int timeout = 0;
 
-    while (controller->pending_requests != NULL && !stop_requested && !controller->fatal_error) {
+    while (controller->pending_requests != NULL && !is_stop_requested() && !controller->fatal_error) {
         poll_events(controller, 0, timeout);
         collect_finished_workers(controller);
         timeout = check_deadlines(controller);

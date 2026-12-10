@@ -8,11 +8,15 @@
 #include <time.h>
 #include <unistd.h>
 
-sig_atomic_t stop_requested = 0;
+volatile sig_atomic_t stop_requested = 0;
 
 void handle_signal(int signal_number) {
     (void)signal_number;
     stop_requested = 1;
+}
+
+int is_stop_requested(void) {
+    return stop_requested;
 }
 
 int install_signal_handlers(void) {
