@@ -1,0 +1,103 @@
+18551 execve("./lab678_controller", ["./lab678_controller"], 0xffffd5072a18 /* 65 vars */) = 0
+18551 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0xedca8015f308, parent_tid=0xedca8015efb0, exit_signal=0, stack=0xedca7f950000, stack_size=0x80e7c0, tls=0xedca8015f600} => {parent_tid=[18552]}, 88) = 18552
+18551 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0xedca7f94f308, parent_tid=0xedca7f94efb0, exit_signal=0, stack=0xedca7f140000, stack_size=0x80e7c0, tls=0xedca7f94f600} => {parent_tid=[18553]}, 88) = 18553
+18551 unlinkat(AT_FDCWD, "/tmp/lab678-Vje0U7/0", 0) = -1 ENOENT (No such file or directory)
+18551 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC, 0) = 9
+18551 bind(9, {sa_family=AF_UNIX, sun_path="/tmp/lab678-Vje0U7/0"}, 22) = 0
+18553 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC, 0) = 11
+18553 connect(11, {sa_family=AF_UNIX, sun_path="/tmp/lab678-Vje0U7/1"}, 22 <unfinished ...>
+18551 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD <unfinished ...>
+18553 <... connect resumed>)            = -1 ENOENT (No such file or directory)
+18551 <... clone resumed>, child_tidptr=0xedca80c9d0f0) = 18554
+18554 execve("./lab678_worker", ["lab678_worker", "/tmp/lab678-Vje0U7", "1"], 0xfffffb6f6b88 /* 65 vars */) = 0
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18554 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0xe31f6efbf308, parent_tid=0xe31f6efbefb0, exit_signal=0, stack=0xe31f6e7b0000, stack_size=0x80e7c0, tls=0xe31f6efbf600} => {parent_tid=[18555]}, 88) = 18555
+18554 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0xe31f6e7af308, parent_tid=0xe31f6e7aefb0, exit_signal=0, stack=0xe31f6dfa0000, stack_size=0x80e7c0, tls=0xe31f6e7af600} => {parent_tid=[18556]}, 88) = 18556
+18554 unlinkat(AT_FDCWD, "/tmp/lab678-Vje0U7/1", 0) = -1 ENOENT (No such file or directory)
+18554 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC, 0) = 9
+18554 bind(9, {sa_family=AF_UNIX, sun_path="/tmp/lab678-Vje0U7/1"}, 22) = 0
+18556 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC, 0) = 11
+18556 connect(11, {sa_family=AF_UNIX, sun_path="/tmp/lab678-Vje0U7/0"}, 22) = 0
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18553 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC, 0) = 12
+18553 connect(12, {sa_family=AF_UNIX, sun_path="/tmp/lab678-Vje0U7/1"}, 22) = 0
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18553 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC, 0) = 14
+18551 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD <unfinished ...>
+18553 connect(14, {sa_family=AF_UNIX, sun_path="/tmp/lab678-Vje0U7/2"}, 22) = -1 ENOENT (No such file or directory)
+18551 <... clone resumed>, child_tidptr=0xedca80c9d0f0) = 18557
+18557 execve("./lab678_worker", ["lab678_worker", "/tmp/lab678-Vje0U7", "2"], 0xfffffb6f6b88 /* 65 vars */) = 0
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18556 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC, 0) = 14
+18556 connect(14, {sa_family=AF_UNIX, sun_path="/tmp/lab678-Vje0U7/2"}, 22) = -1 ENOENT (No such file or directory)
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18557 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0xef9afc23f308, parent_tid=0xef9afc23efb0, exit_signal=0, stack=0xef9afba30000, stack_size=0x80e7c0, tls=0xef9afc23f600} => {parent_tid=[18558]}, 88) = 18558
+18557 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0xef9afba2f308, parent_tid=0xef9afba2efb0, exit_signal=0, stack=0xef9afb220000, stack_size=0x80e7c0, tls=0xef9afba2f600} => {parent_tid=[18559]}, 88) = 18559
+18557 unlinkat(AT_FDCWD, "/tmp/lab678-Vje0U7/2", 0) = -1 ENOENT (No such file or directory)
+18557 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC, 0) = 9
+18557 bind(9, {sa_family=AF_UNIX, sun_path="/tmp/lab678-Vje0U7/2"}, 22) = 0
+18559 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC, 0) = 11
+18559 connect(11, {sa_family=AF_UNIX, sun_path="/tmp/lab678-Vje0U7/0"}, 22) = 0
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18553 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC, 0) = 15
+18553 connect(15, {sa_family=AF_UNIX, sun_path="/tmp/lab678-Vje0U7/2"}, 22) = 0
+18559 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC, 0) = 14
+18559 connect(14, {sa_family=AF_UNIX, sun_path="/tmp/lab678-Vje0U7/1"}, 22) = 0
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18556 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC, 0) = 15
+18556 connect(15, {sa_family=AF_UNIX, sun_path="/tmp/lab678-Vje0U7/2"}, 22) = 0
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18551 wait4(18554, NULL, WNOHANG, NULL) = 0
+18551 kill(18554, SIGTERM)              = 0
+18554 --- SIGTERM {si_signo=SIGTERM, si_code=SI_USER, si_pid=18551, si_uid=1000} ---
+18551 wait4(18554, NULL, WNOHANG, NULL) = 0
+18555 +++ exited with 0 +++
+18556 +++ exited with 0 +++
+18554 +++ exited with 0 +++
+18551 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=18554, si_uid=1000, si_status=0, si_utime=0, si_stime=1 /* 0.01 s */} ---
+18551 wait4(18554, NULL, WNOHANG, NULL) = 18554
+18551 unlinkat(AT_FDCWD, "/tmp/lab678-Vje0U7/1", 0) = 0
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18551 wait4(-1, NULL, WNOHANG, NULL)    = 0
+18551 wait4(18557, NULL, WNOHANG, NULL) = 0
+18551 kill(18557, SIGTERM)              = 0
+18551 wait4(18557 <unfinished ...>
+18557 --- SIGTERM {si_signo=SIGTERM, si_code=SI_USER, si_pid=18551, si_uid=1000} ---
+18551 <... wait4 resumed>, NULL, WNOHANG, NULL) = 0
+18558 +++ exited with 0 +++
+18559 +++ exited with 0 +++
+18557 +++ exited with 0 +++
+18551 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=18557, si_uid=1000, si_status=0, si_utime=0, si_stime=1 /* 0.01 s */} ---
+18551 wait4(18557, NULL, WNOHANG, NULL) = 18557
+18551 unlinkat(AT_FDCWD, "/tmp/lab678-Vje0U7/2", 0) = 0
+18552 +++ exited with 0 +++
+18553 +++ exited with 0 +++
+18551 unlinkat(AT_FDCWD, "/tmp/lab678-Vje0U7/0", 0) = 0
+18551 unlinkat(AT_FDCWD, "/tmp/lab678-Vje0U7", AT_REMOVEDIR) = 0
+18551 +++ exited with 0 +++
