@@ -1,0 +1,17 @@
+max_parallel: 2
+barriers: [build]
+
+jobs:
+  - name: prepare
+    command: echo 'Подготовка'
+  - name: build_a
+    command: sleep 15; echo 'Первая часть готова'
+    depends_on: [prepare]
+    barrier: build
+  - name: build_b
+    command: sleep 2; echo 'Вторая часть готова'
+    depends_on: [prepare]
+    barrier: build
+  - name: finish
+    command: echo 'Обе части готовы'
+    depends_on: [build_a]
