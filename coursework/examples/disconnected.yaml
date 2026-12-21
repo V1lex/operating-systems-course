@@ -1,0 +1,6 @@
+max_parallel: 2
+jobs:
+  - name: first
+    command: echo first
+  - name: second
+    command: echo second

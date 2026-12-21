@@ -1,0 +1,13 @@
+max_parallel: 2
+jobs:
+  - name: start
+    command: echo start
+  - name: long_task
+    command: sleep 5; echo unexpected
+    depends_on: [start]
+  - name: fail
+    command: sleep 1; exit 3
+    depends_on: [start]
+  - name: finish
+    command: echo unexpected
+    depends_on: [long_task, fail]

@@ -1,0 +1,8 @@
+max_parallel: 2
+jobs:
+  - name: first
+    command: echo first
+    depends_on: [second]
+  - name: second
+    command: echo second
+    depends_on: [first]

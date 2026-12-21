@@ -1,0 +1,16 @@
+max_parallel: 2
+barriers: [stage]
+jobs:
+  - name: start
+    command: echo start
+  - name: first
+    command: sleep 0.2; echo first
+    depends_on: [start]
+    barrier: stage
+  - name: second
+    command: sleep 1; echo second
+    depends_on: [start]
+    barrier: stage
+  - name: finish
+    command: echo finish
+    depends_on: [first]
