@@ -1,7 +1,6 @@
 #include "scheduler.h"
 
 #include <errno.h>
-#include <limits.h>
 #include <stdint.h>
 #include <stdio.h>
 #include <stdlib.h>
@@ -157,14 +156,9 @@ int parse_document(yaml_document_t* document, Graph* graph) {
             char* end = NULL;
             errno = 0;
             unsigned long long limit = strtoull(number, &end, 10);
-            if (errno || end == number || *end || limit == 0) {
+            if (errno || end == number || *end || limit == 0 || limit > SIZE_MAX) {
                 return 0;
             }
-#if SIZE_MAX < ULLONG_MAX
-            if (limit > SIZE_MAX) {
-                return 0;
-            }
-#endif
             graph->limit = (size_t)limit;
         }
         if (field == 2 && !read_list(document, value, &graph->barriers, &graph->barrier_count)) {
