@@ -118,16 +118,15 @@ int collect_job(Graph* graph, int options, size_t* running, size_t* completed) {
 }
 
 int run_graph(Graph* graph) {
-    struct sigaction action = {0}, old_int, old_term;
+    struct sigaction action = {0};
     action.sa_handler = handle_signal;
     sigemptyset(&action.sa_mask);
-    if (sigaction(SIGINT, &action, &old_int) == -1) {
+    if (sigaction(SIGINT, &action, NULL) == -1) {
         perror("sigaction");
         return 0;
     }
-    if (sigaction(SIGTERM, &action, &old_term) == -1) {
+    if (sigaction(SIGTERM, &action, NULL) == -1) {
         perror("sigaction");
-        sigaction(SIGINT, &old_int, NULL);
         return 0;
     }
     size_t running = 0, completed = 0;
@@ -172,7 +171,5 @@ int run_graph(Graph* graph) {
     if (!ok) {
         stop_jobs(graph);
     }
-    sigaction(SIGINT, &old_int, NULL);
-    sigaction(SIGTERM, &old_term, NULL);
     return ok;
 }
