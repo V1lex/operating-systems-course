@@ -138,7 +138,6 @@ int validate_graph(Graph* graph) {
         return 0;
     }
 
-    /* Зависимые задачи ждут всех участников соответствующего барьера. */
     for (size_t i = 0; i < graph->count; i++) {
         if (graph->jobs[i].barrier == NULL) {
             continue;
